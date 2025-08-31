@@ -1,0 +1,41 @@
+---
+description:
+globs:
+alwaysApply: true
+---
+# Cursor Rules - React + TypeScript
+
+## Naming & Files
+- Use `kebab-case` for all file names
+- Put components in `components` directory
+- Props interface: `ComponentNameProps`
+
+## TypeScript
+- Use `function` over `const` for functions
+- Use `Array<T>` over `T[]` for arrays
+- Use `interface` for objects, `type` for unions
+- Avoid `React.FC` - use explicit function declarations
+
+## Components
+- One component per file, named exports
+- Destructure props: `({ prop1, prop2 }: Props) =>`
+- Reuse and compose components
+- Use idiomatic React patterns
+
+## Hooks
+- Use `useState<Type>()` with explicit typing
+- Use `useCallback` for event handlers passed as props
+- Use `useMemo` for expensive calculations only
+
+## Performance
+- Lazy load with `React.lazy()`
+- Memoize with `React.memo()` when needed
+- Proper dependency arrays in `useEffect`
+
+## Validation
+- Use `zod` for validation
+- Schema names: `camelCase` + `Schema` suffix
+- Validate API responses and form inputs
+
+## Toaster 
+- Use react host toast library for toaster
