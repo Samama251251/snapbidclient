@@ -75,15 +75,15 @@ export function SignupPage() {
     <div className="min-h-screen bg-base-100">
       <div className="flex min-h-screen">
         {/* Left side - Branding */}
-        <div className="hidden lg:flex lg:w-1/2 bg-accent relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-accent to-accent/80"></div>
-          <div className="relative z-10 flex flex-col justify-center items-center text-accent-content p-12">
+        <div className="hidden lg:flex lg:w-1/2 bg-primary relative overflow-hidden">
+          <div className="absolute inset-0 bg-gradient-to-br from-primary to-primary/80"></div>
+          <div className="relative z-10 flex flex-col justify-center items-center text-primary-content p-12">
             <div className="text-center space-y-6">
-              <div className="w-16 h-16 bg-accent-content/20 rounded-2xl flex items-center justify-center mb-6">
-                <span className="text-accent-content font-bold text-3xl">S</span>
+              <div className="w-16 h-16 bg-primary-content/20 rounded-2xl flex items-center justify-center mb-6">
+                <span className="text-primary-content font-bold text-3xl">S</span>
               </div>
               <h1 className="text-4xl font-bold">Join SnapBid Today</h1>
-              <p className="text-xl text-accent-content/80 max-w-md">
+              <p className="text-xl text-primary-content/80 max-w-md">
                 Create your account and start participating in thrilling live sports auctions.
               </p>
             </div>
@@ -244,7 +244,7 @@ export function SignupPage() {
                 </Link>
               </p>
               
-              <Link to="/" className="link link-accent text-sm">
+              <Link to="/" className="link link-primary text-sm">
                 ← Back to Home
               </Link>
             </div>
