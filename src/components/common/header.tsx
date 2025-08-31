@@ -8,7 +8,7 @@ export function Header() {
   const isAuthPage = location.pathname === '/login' || location.pathname === '/signup'
 
   return (
-    <header className="navbar bg-base-100 shadow-sm px-4 lg:px-8">
+    <header className="navbar bg-base-100 border-b border-base-300 px-4 lg:px-8">
       <div className="navbar-start">
         {/* Mobile menu */}
         <div className="dropdown lg:hidden">

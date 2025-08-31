@@ -1,16 +1,8 @@
 import { useCallback, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { z } from 'zod'
-
-const loginSchema = z.object({
-  email: z.string().email('Please enter a valid email address'),
-  password: z.string().min(1, 'Password is required'),
-})
-
-interface LoginFormData {
-  email: string
-  password: string
-}
+import { loginSchema } from '../types/auth'
+import type { LoginFormData } from '../types/auth'
 
 export function LoginPage() {
   const [formData, setFormData] = useState<LoginFormData>({
@@ -70,14 +62,14 @@ export function LoginPage() {
       <div className="flex min-h-screen">
         {/* Left side - Branding */}
         <div className="hidden lg:flex lg:w-1/2 bg-primary relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-primary to-primary/80"></div>
+          <div className="absolute inset-0 bg-primary opacity-95"></div>
           <div className="relative z-10 flex flex-col justify-center items-center text-primary-content p-12">
             <div className="text-center space-y-6">
-              <div className="w-16 h-16 bg-primary-content/20 rounded-2xl flex items-center justify-center mb-6">
+              <div className="w-16 h-16 bg-primary-content/20 rounded-lg flex items-center justify-center mb-4">
                 <span className="text-primary-content font-bold text-3xl">S</span>
               </div>
-              <h1 className="text-4xl font-bold">Welcome Back to SnapBid</h1>
-              <p className="text-xl text-primary-content/80 max-w-md">
+              <h1 className="text-3xl font-bold">Welcome Back to SnapBid</h1>
+              <p className="text-lg text-primary-content/80 max-w-sm">
                 Join the excitement of live sports auctions. Bid on your favorite moments in real-time.
               </p>
             </div>

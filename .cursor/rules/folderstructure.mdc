@@ -1,0 +1,52 @@
+---
+description:
+globs:
+alwaysApply: true
+---
+# Cursor Rules - Folder Structure
+
+## Page Organization
+- Move all page components to `pages/` directory
+- Page files should be named `kebab-case.tsx`
+- Each page exports default component: `export default function HomePage() {}`
+- Keep pages thin - delegate to feature components
+
+## Component Organization
+- Group components by feature/page in `components/` subdirectories
+- Structure: `components/landing/`, `components/dashboard/`, `components/shared/`
+- Shared/reusable components go in `components/shared/`
+- Page-specific components go in respective feature folders
+
+## Folder Structure
+```
+src/
+├── pages/
+│   ├── home-page.tsx
+│   ├── about-page.tsx
+│   └── dashboard-page.tsx
+├── components/
+│   ├── landing/
+│   │   ├── hero-section.tsx
+│   │   ├── features-grid.tsx
+│   │   └── call-to-action.tsx
+│   ├── dashboard/
+│   │   ├── sidebar.tsx
+│   │   ├── stats-card.tsx
+│   │   └── data-table.tsx
+│   └── shared/
+│       ├── header.tsx
+│       ├── footer.tsx
+│       └── loading-spinner.tsx
+```
+
+## Naming Rules
+- Pages: `home-page.tsx`, `user-profile-page.tsx`
+- Components: `hero-section.tsx`, `stats-card.tsx`
+- Folders: `landing/`, `dashboard/`, `shared/`
+- Use descriptive names that indicate purpose/location
+
+## Import Organization
+- Use barrel exports (`index.ts`) in feature folders
+- Import pages from `@/pages/`
+- Import components from `@/components/feature/`
+- Keep shared components easily accessible

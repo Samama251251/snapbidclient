@@ -1,8 +1,5 @@
 import { useState, useEffect } from 'react';
-
-interface ThemeToggleProps {
-  className?: string;
-}
+import type { ThemeToggleProps } from '../../types/components'
 
 export function ThemeToggle({ className = '' }: ThemeToggleProps) {
   const [theme, setTheme] = useState<string>('light');

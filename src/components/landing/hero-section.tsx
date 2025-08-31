@@ -1,23 +1,21 @@
-interface HeroSectionProps {
-  onCreateRoom: () => void;
-}
+import type { HeroSectionProps } from '../../types/components'
 
 export function HeroSection({ onCreateRoom }: HeroSectionProps) {
   return (
-    <section className="min-h-screen bg-gradient-to-br from-base-200 via-base-100 to-primary/5 pt-20">
+    <section className="min-h-screen bg-base-100 pt-16">
       <div className="container mx-auto px-4 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 items-center min-h-[80vh]">
+        <div className="grid lg:grid-cols-2 gap-8 items-center min-h-screen">
           {/* Left Column - Content */}
           <div className="space-y-8">
             <div className="space-y-4">
               <div className="badge badge-primary badge-lg">
                 Live Fantasy Auctions
               </div>
-              <h1 className="text-5xl lg:text-6xl font-bold leading-tight">
+              <h1 className="text-4xl lg:text-5xl font-bold leading-tight">
                 Build Your Dream Team Through 
                 <span className="text-primary block mt-2">Live Auctions</span>
               </h1>
-              <p className="text-xl text-base-content/70 max-w-lg">
+              <p className="text-lg text-base-content/70 max-w-md">
                 Create private rooms, invite friends, and bid on your favorite football and cricket players in real-time auctions. Experience the thrill of fantasy sports like never before.
               </p>
             </div>
@@ -60,7 +58,7 @@ export function HeroSection({ onCreateRoom }: HeroSectionProps) {
           {/* Right Column - Visual */}
           <div className="relative">
             {/* Auction Interface Mockup */}
-            <div className="relative z-10 bg-base-100 rounded-2xl shadow-2xl p-6 border border-base-300">
+            <div className="relative z-10 bg-base-100 rounded-lg border border-base-300 p-6">
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center space-x-2">
                   <div className="w-3 h-3 bg-error rounded-full"></div>
@@ -71,7 +69,7 @@ export function HeroSection({ onCreateRoom }: HeroSectionProps) {
               </div>
 
               {/* Player Card */}
-              <div className="card bg-gradient-to-r from-primary/10 to-accent/10 mb-4">
+              <div className="card bg-base-200 mb-4">
                 <div className="card-body p-4">
                   <div className="flex items-center space-x-4">
                     <div className="avatar">

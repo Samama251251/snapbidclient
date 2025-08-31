@@ -1,19 +1,17 @@
-interface CtaSectionProps {
-  onGetStarted: () => void;
-}
+import type { CtaSectionProps } from '../../types/components'
 
 export function CtaSection({ onGetStarted }: CtaSectionProps) {
   return (
-    <section className="py-20 bg-gradient-to-r from-primary/5 via-accent/5 to-accent/10">
+    <section className="py-16 bg-base-200">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="max-w-4xl mx-auto">
           {/* Main CTA */}
           <div className="text-center mb-16">
-            <h2 className="text-4xl lg:text-5xl font-bold mb-6">
+            <h2 className="text-3xl lg:text-4xl font-bold mb-4">
               Ready to Start Your
               <span className="text-primary block">Fantasy Auction?</span>
             </h2>
-            <p className="text-xl text-base-content/70 mb-8 max-w-2xl mx-auto">
+            <p className="text-lg text-base-content/70 mb-6 max-w-xl mx-auto">
               Join thousands of fantasy sports fans already enjoying the most exciting way to build their dream teams.
             </p>
             <button 
@@ -28,7 +26,7 @@ export function CtaSection({ onGetStarted }: CtaSectionProps) {
           </div>
 
           {/* Room Preview */}
-          <div className="bg-base-100 rounded-2xl shadow-xl p-8 mb-12 border border-base-300">
+          <div className="bg-base-100 rounded-lg p-6 mb-8 border border-base-300">
             <div className="text-center mb-8">
               <h3 className="text-2xl font-bold mb-2">Quick Room Setup Preview</h3>
               <p className="text-base-content/60">See how easy it is to get started</p>
@@ -79,7 +77,7 @@ export function CtaSection({ onGetStarted }: CtaSectionProps) {
                     <div className="flex -space-x-2">
                       {[1, 2, 3, 4, 5].map((i) => (
                         <div key={i} className="avatar">
-                          <div className="w-8 rounded-full bg-gradient-to-r from-primary to-accent flex items-center justify-center text-xs text-white">
+                          <div className="w-8 rounded-full bg-primary flex items-center justify-center text-xs text-primary-content">
                             {i}
                           </div>
                         </div>

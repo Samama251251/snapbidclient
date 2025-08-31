@@ -1,25 +1,8 @@
 import { useCallback, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { z } from 'zod'
-
-const signupSchema = z.object({
-  firstName: z.string().min(2, 'First name must be at least 2 characters'),
-  lastName: z.string().min(2, 'Last name must be at least 2 characters'),
-  email: z.string().email('Please enter a valid email address'),
-  password: z.string().min(8, 'Password must be at least 8 characters'),
-  confirmPassword: z.string(),
-}).refine((data) => data.password === data.confirmPassword, {
-  message: "Passwords don't match",
-  path: ["confirmPassword"],
-})
-
-interface SignupFormData {
-  firstName: string
-  lastName: string
-  email: string
-  password: string
-  confirmPassword: string
-}
+import { signupSchema } from '../types/auth'
+import type { SignupFormData } from '../types/auth'
 
 export function SignupPage() {
   const [formData, setFormData] = useState<SignupFormData>({
@@ -76,14 +59,14 @@ export function SignupPage() {
       <div className="flex min-h-screen">
         {/* Left side - Branding */}
         <div className="hidden lg:flex lg:w-1/2 bg-primary relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-primary to-primary/80"></div>
+          <div className="absolute inset-0 bg-primary opacity-95"></div>
           <div className="relative z-10 flex flex-col justify-center items-center text-primary-content p-12">
             <div className="text-center space-y-6">
-              <div className="w-16 h-16 bg-primary-content/20 rounded-2xl flex items-center justify-center mb-6">
+              <div className="w-16 h-16 bg-primary-content/20 rounded-lg flex items-center justify-center mb-4">
                 <span className="text-primary-content font-bold text-3xl">S</span>
               </div>
-              <h1 className="text-4xl font-bold">Join SnapBid Today</h1>
-              <p className="text-xl text-primary-content/80 max-w-md">
+              <h1 className="text-3xl font-bold">Join SnapBid Today</h1>
+              <p className="text-lg text-primary-content/80 max-w-sm">
                 Create your account and start participating in thrilling live sports auctions.
               </p>
             </div>
