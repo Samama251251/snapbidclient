@@ -1,13 +1,13 @@
 import { useCallback } from 'react'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
-import { Header } from './components/header'
-import { HeroSection } from './components/hero-section'
-import { FeaturesSection } from './components/features-section'
-import { SportsShowcase } from './components/sports-showcase'
-import { CtaSection } from './components/cta-section'
-import { Footer } from './components/footer'
-import { SignupPage } from './components/signup-page'
-import { LoginPage } from './components/login-page'
+import { Header } from './components/common/header'
+import { HeroSection } from './components/landing/hero-section'
+import { FeaturesSection } from './components/landing/features-section'
+import { SportsShowcase } from './components/landing/sports-showcase'
+import { CtaSection } from './components/landing/cta-section'
+import { Footer } from './components/common/footer'
+import { SignupPage } from './pages/signup-page'
+import { LoginPage } from './pages/login-page'
 
 function HomePage() {
   const handleGetStarted = useCallback(() => {
@@ -22,7 +22,7 @@ function HomePage() {
 
   return (
     <>
-      <Header onGetStarted={handleGetStarted} />
+      <Header />
       <main>
         <HeroSection onCreateRoom={handleCreateRoom} />
         <FeaturesSection />

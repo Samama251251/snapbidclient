@@ -1,11 +1,9 @@
 import { Link, useLocation } from 'react-router-dom'
 import { ThemeToggle } from './theme-toggle';
 
-interface HeaderProps {
-  onGetStarted?: () => void;
-}
 
-export function Header({ onGetStarted }: HeaderProps) {
+
+export function Header() {
   const location = useLocation()
   const isAuthPage = location.pathname === '/login' || location.pathname === '/signup'
 
