@@ -1,0 +1,30 @@
+---
+description:
+globs:
+alwaysApply: true
+---
+# Cursor Rules - Daisy UI Colors
+
+## Color Usage
+- ALWAYS use semantic colors: `bg-primary`, `text-secondary`, `border-accent`
+- NEVER use hardcoded colors: `bg-blue-500`, `text-green-600`
+- Use Daisy component modifiers: `btn-primary`, `checkbox-secondary`
+- Pair colors with content variants: `bg-primary` + `text-primary-content`
+
+## Semantic Color System
+- **Brand**: `primary`, `secondary`, `accent` + their `-content` pairs
+- **Surfaces**: `base-100` (lightest), `base-200`, `base-300` (darkest)
+- **States**: `success`, `warning`, `error`, `info` + their `-content` pairs
+- **Neutral**: `neutral` + `neutral-content` for muted UI
+
+## Component Rules
+- Let Daisy components handle colors automatically: `btn btn-primary`
+- Override only when necessary: `btn btn-primary !bg-custom-500`
+- Use `-content` colors for text on colored backgrounds
+- Maintain color consistency across themes
+
+## Anti-Patterns to Avoid
+- Mixing hardcoded + semantic colors in same component
+- Using arbitrary color values instead of design tokens
+- Ignoring `-content` variants for proper contrast
+- Adding `dark:` classes when Daisy handles theme switching

@@ -1,0 +1,30 @@
+---
+description:
+globs:
+alwaysApply: true
+---
+# Cursor Rules - Avoid AI Anti-Patterns
+
+## Design Constraints
+- NO generic hero sections with stock photos + centered text + CTA
+- NO purple/blue gradients as default (`from-purple-500 to-blue-600`)
+- NO cookie-cutter 3-column grids or predictable layouts
+- NO oversized headings, excessive padding, or bloated spacing
+- NO excessive drop shadows or rounded corners everywhere
+- NO identical white card patterns in perfect grids
+
+## Tailwind Rules
+- NO arbitrary values like `w-[347px]` - use design tokens only
+- NO responsive class spam - max 2 breakpoints per property
+- NO random color values - establish consistent color system
+- NO utility class soup - max 12 classes per element
+- Use custom CSS for complex styles instead of forcing utilities
+- Create component variants instead of inline style overrides
+
+## Component Principles
+- Break hero sections into unique, contextual designs
+- Use asymmetrical layouts and unexpected compositions
+- Establish color palette before coding - stick to 3-5 colors max
+- Create spacing system - use consistent padding/margin scale
+- Design mobile-first, add desktop enhancements sparingly
+- Make cards visually distinct with purpose-driven styling
